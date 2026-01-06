@@ -1,0 +1,18 @@
+@import "tailwindcss";
+.card {
+  background-color: rgb(238,236,236);
+  padding:0.9rem;
+  border:1px solid grey;
+  border-radius: 0.5rem;
+  box-shadow: 0 10px 15px -3px rgba(201,196,196,0.671);
+}
+.card:hover{
+  box-shadow: 0 20px 25px -5px rgba(201,196,196,0.671);
+}
+.input{
+  width: 100%;
+  padding: 0.6rem;
+  background: gainsboro;
+  color:rgb(46,41,41);
+  border-radius: 0.5rem;
+}
